@@ -1,10 +1,10 @@
 # Project-level configuration.
 cmake_minimum_required(VERSION 3.14)
-project(pertemuan_4_shaila_2306125 LANGUAGES CXX)
+project(uts_kamilaeni_2306098 LANGUAGES CXX)
 
 # The name of the executable created for the application. Change this to change
 # the on-disk name of your application.
-set(BINARY_NAME "pertemuan_4_shaila_2306125")
+set(BINARY_NAME "uts_kamilaeni_2306098")
 
 # Explicitly opt in to modern CMake behaviors to avoid warnings with recent
 # versions of CMake.

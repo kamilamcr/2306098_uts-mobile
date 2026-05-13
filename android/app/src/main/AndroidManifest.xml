@@ -1,6 +1,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
-        android:label="pertemuan_4_shaila_2306125"
+        android:label="uts_kamilaeni_2306098"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity
